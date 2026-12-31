@@ -1,0 +1,4 @@
+{
+  "buildCommand": "mkdir -p public && cp portfolio-preview.html public/index.html && cp Ali-Raza-Resume.pdf og-image.png public/",
+  "outputDirectory": "public"
+}
